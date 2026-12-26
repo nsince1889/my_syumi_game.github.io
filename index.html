@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8">
+<title>テトラポッド葉山 ポートフォリオ</title>
+<meta name="claude:search" content="ゲームデザイナー、テトラポッド葉山(知久温)のポートフォリオサイト。経歴と担当タイトル、得意分野、登壇・執筆・教育の実績一覧(種類で絞り込み可)、日本語と英語の切り替え、PERACON入賞作の企画シートを掲載。赤と白の画面に巨大なジッパーに乗るキャラクターのイラスト。Game designer portfolio website in Japanese and English.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Zen+Kaku+Gothic+New:wght@400;500;700;900&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#1b191a);--ink:light-dark(#1b191a,#f4f1f0);--sub:light-dark(#5c5557,#b9b1b2);--line:light-dark(#d9d4d3,#433e40);--steel:light-dark(#eceae8,#272425);--card:light-dark(#fff,#312d2f);--red:#c4122b;--link:light-dark(#b00f26,#ff8a93);--spark:#ff9a4d}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:64px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.8 "Zen Kaku Gothic New","Hiragino Sans","Noto Sans JP",sans-serif;overflow-x:clip;overflow-wrap:anywhere}
+h1,h2{font-family:"Dela Gothic One","Zen Kaku Gothic New",sans-serif;font-weight:400;line-height:1.2;margin:0}h1,h2,h3{word-break:auto-phrase}
+h2{font-size:clamp(30px,4.6vw,46px)}h3{font-size:20px;line-height:1.5;margin:0;font-weight:900}
+p,ul,dl,dd{margin:0}ul{padding:0;list-style:none}img{max-width:100%;height:auto;display:block}
+a{color:var(--link);text-underline-offset:3px}
+:focus-visible{outline:3px solid var(--spark);outline-offset:3px}
+.in{max-width:1240px;margin-inline:auto}
+.band{padding:clamp(52px,7vw,96px) max(5vw,16px)}
+.steel{background:var(--steel)}.red{background:var(--red);color:#fff}.red a{color:#fff}
+/* ジッパーの歯。セクションの境目に使う */
+.zip{height:18px;background:repeating-linear-gradient(90deg,#a9a29e 0 5px,#e6e2df 5px 12px,#1b191a 12px 20px);border-block:3px solid #1b191a}
+
+nav{position:sticky;top:0;z-index:5;background:#1b191a;padding-inline:max(5vw,16px);display:flex;align-items:center;gap:16px}.ln{flex:1;display:flex;gap:24px;overflow-x:auto;scrollbar-width:none}
+.lang{flex:none;display:flex}.lang button{border:0;border-radius:0;min-height:48px;padding:0 12px;color:#fff;font-size:14px}.lang button[aria-pressed=true]{background:var(--red)}
+nav a{flex:none;color:#fff;text-decoration:none;font-weight:700;font-size:15px;line-height:48px}nav a:hover{color:var(--spark)}
+
+.hero{position:relative;background:var(--red);color:#fff;min-height:min(700px,calc(100vh - 48px));display:grid;align-items:center;overflow:hidden;isolation:isolate}
+.hero svg{position:absolute;inset:0;width:100%;height:100%;z-index:-1}.hero .m{display:none}
+.hero>img{position:absolute;right:0;bottom:0;height:100%;width:auto;max-width:none}
+.hero .t{padding:56px 0 56px max(5vw,16px);width:52%}
+.hero h1{font-size:clamp(60px,8.6vw,116px);line-height:1.08}
+html:lang(en) .hero h1{font-size:clamp(44px,6.4vw,88px)}
+.hero .y0{font-weight:700;margin-top:6px}.hero .y0:empty{display:none}
+.hero .n{font-weight:700;font-size:22px;margin-top:12px}
+.hero .r{font-weight:900;font-size:clamp(18px,1.9vw,23px);line-height:1.6;margin-top:24px}
+.hero .d{margin-top:14px;max-width:30em}
+.go{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+.go a{display:inline-block;background:#fff;color:#1b191a;text-decoration:none;font-weight:700;line-height:44px;padding-inline:20px;border-radius:4px}
+.go a:first-child{background:#1b191a;color:#fff}.go a:hover{background:var(--spark);color:#1b191a}
+.cr{position:absolute;right:12px;bottom:8px;font-size:13px;line-height:1.4;background:#fff;color:#1b191a;padding:3px 8px;border-radius:3px}.cr a{color:#1b191a}
+
+.two{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(28px,5vw,72px)}
+.lead{font-size:18px;margin-top:22px}
+.facts{margin-top:24px;color:var(--sub)}
+.traits{border-top:2px solid var(--ink)}
+.traits>div{display:grid;grid-template-columns:5em 1fr;gap:16px;padding:18px 0;border-bottom:1px solid var(--line)}
+dt{font-weight:900}.traits li+li{margin-top:6px}
+
+.job{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:12px clamp(28px,5vw,72px);padding:30px 0;border-top:2px solid var(--ink)}
+.job .y{font:400 clamp(28px,3.4vw,40px)/1.1 "Dela Gothic One",sans-serif;color:var(--link)}
+.games{display:grid;gap:24px}.games ul{margin-top:4px}
+.dot li{padding-left:1.1em;position:relative}.dot li::before{content:"";position:absolute;left:0;top:.75em;width:7px;height:7px;background:var(--red);transform:rotate(45deg)}
+.red .dot li::before{background:#fff}
+
+.main4{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:36px clamp(28px,5vw,72px);margin-top:36px}
+.main4>div{border-top:2px solid #fff;padding-top:16px}.main4 ul{margin-top:8px}
+.main4 h3{font-size:24px}
+.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px clamp(24px,4vw,56px)}
+.three h3{border-bottom:2px solid var(--ink);padding-bottom:8px;margin-bottom:12px}
+.three small{display:block;font-size:14px;color:var(--sub);line-height:1.6}.three li+li{margin-top:8px}
+
+.cert li{display:grid;grid-template-columns:96px minmax(0,1fr);gap:16px;align-items:center}.cert li+li{margin-top:16px}.cert img{width:96px;background:#fff;border-radius:4px;padding:6px}.cert img[src*=ux]{padding:0}
+.offer{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));margin-top:16px;column-gap:32px}
+.offer li{border-bottom:1px solid var(--line);padding:12px 0;font-weight:700}
+.theme li{font-size:20px;font-weight:900;line-height:1.55;padding:14px 0;border-bottom:1px solid var(--line)}
+
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:26px}
+button{font:inherit;font-size:15px;font-weight:700;cursor:pointer;min-height:44px;padding:0 18px;border:2px solid var(--ink);background:none;color:var(--ink);border-radius:4px}
+.chips button[aria-pressed=true]{background:var(--red);border-color:var(--red);color:#fff}
+.yr{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,10fr);gap:16px 28px;margin-top:44px}
+.yr>b{font:400 clamp(30px,3.6vw,44px)/1 "Dela Gothic One",sans-serif;color:var(--link)}
+html:lang(en) body{line-height:1.6;hyphens:manual}html:lang(en) .traits>div{grid-template-columns:6.5em 1fr}
+.cards{columns:3 270px;column-gap:20px}
+.c{break-inside:avoid;background:var(--card);margin-bottom:20px;border-radius:4px;overflow:hidden;box-shadow:0 1px 3px #0003}
+.c img{width:100%;border-bottom:1px solid var(--line)}
+.c.book img{width:56%;margin:20px auto 0;border:0;box-shadow:0 4px 14px #0004}
+.c>div{padding:16px 18px 18px}.c .k{font-size:13px;font-weight:700;color:var(--link)}
+.c h3{font-size:17px}.c p{font-size:15px;line-height:1.7;margin-top:8px}
+.c ul{margin-top:8px;font-size:14px;line-height:1.6}.c li{padding:4px 0}
+
+.sheet{display:grid;align-items:start;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin-top:32px}
+.sheet button{display:block;width:100%;padding:0;border:0;border-radius:4px;overflow:hidden;text-align:left;background:#fff;color:#1b191a}
+.sheet img{width:100%}.sheet button{font-weight:400}.sheet span{display:block;padding:12px 16px;line-height:1.5}.sheet b{font-size:18px;display:block}
+.made{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(28px,5vw,64px);align-items:start}
+.made h3{font-size:24px;margin-bottom:10px}.made img{border-radius:4px;margin-bottom:18px}.made ul{margin-top:12px}
+dialog{border:0;padding:0;max-width:min(1200px,96vw);max-height:94vh;background:#fff;color:#1b191a;border-radius:4px}dialog::backdrop{background:#000c}
+dialog button{position:absolute;right:8px;top:8px;background:#1b191a;color:#fff;border:0}
+footer{background:#1b191a;color:#fff;padding:clamp(44px,6vw,72px) max(5vw,16px)}footer a{color:#fff}
+footer ul{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:4px 32px;margin:24px 0 32px}
+footer li a{display:block;padding:10px 0;border-bottom:1px solid #554e50;text-decoration:none;font-weight:700}footer li small{display:block;font-weight:400;font-size:14px;color:#c9c1c2}
+footer li a:hover{color:var(--spark)}
+@media(max-width:820px){.two,.job,.three,.yr,.made{grid-template-columns:minmax(0,1fr)}.yr{gap:16px}}
+@media(max-width:900px){
+.hero{display:block;min-height:0}.hero .t{width:auto;padding:44px max(5vw,16px) 64px}.hero>img{position:relative;height:auto;width:min(88vw,500px);margin:0 0 0 auto}.hero svg{display:none}
+.hero .m{display:block;height:calc(min(88vw,500px)*1.244 + 50px);top:auto;bottom:0}.cr{right:auto;left:10px}}
+@media(max-width:640px){
+.main4,.offer,.sheet{grid-template-columns:minmax(0,1fr)}.traits>div{grid-template-columns:4em 1fr}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style></head><body>
+<nav><div class="ln"><a href="#profile" data-t="profile">プロフィール</a><a href="#career" data-t="n1">略歴</a><a href="#skills" data-t="n2">得意分野</a><a href="#research" data-t="n3">研究・教育</a><a href="#works" data-t="n4">登壇・執筆</a><a href="#creation" data-t="n5">企画・創作</a><a href="#links" data-t="n6">リンク</a></div><div class="lang" role="group" aria-label="Language / 言語"><button id="ja" aria-pressed="true" lang="ja">日本語</button><button id="en" aria-pressed="false" lang="en">ENGLISH</button></div></nav>
+
+<header class="hero">
+<svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path d="M66 0H100V100H52Z" fill="#fff"/><g vector-effect="non-scaling-stroke" fill="none"><path d="M66 0 52 100" stroke="#1b191a" stroke-width="30" vector-effect="non-scaling-stroke"/><path d="M66 0 52 100" stroke="#d8d3cf" stroke-width="20" stroke-dasharray="11 8" vector-effect="non-scaling-stroke"/></g></svg>
+<svg class="m" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path d="M0 22 100 4V100H0Z" fill="#fff"/><path d="M0 22 100 4" stroke="#1b191a" stroke-width="26" vector-effect="non-scaling-stroke"/><path d="M0 22 100 4" stroke="#d8d3cf" stroke-width="17" stroke-dasharray="10 7" vector-effect="non-scaling-stroke"/></svg>
+<div class="t">
+<h1 data-t="h1">知久 温</h1><p class="y0" data-t="yomi">ちく あたたか</p><p class="n" data-t="name">テトラポッド葉山</p>
+<p class="r" data-t="role">ビデオゲームデザイナー<br>ゲームデザイン エバンジェリスト</p>
+<p class="d" data-t="intro">レベルデザインを中心に、コンセプト設定やプロトタイプから最終調整まで幅広い工程を担当。ゲームデザインの研究・教育・発信にも取り組んでいます。</p>
+<div class="go"><a href="#works" data-t="go1">登壇・執筆を見る</a><a href="#career" data-t="go2">略歴を見る</a></div>
+</div>
+<img src="img/hero.png" width="459" height="571" alt="巨大なジッパーのスライダーに乗り、火花を散らして進む赤いスーツのキャラクター">
+<p class="cr" data-t="credit">illustrated by <a href="https://x.com/nitokiyoshi">弐藤潔</a></p>
+</header>
+
+<main>
+<section class="band" id="profile"><div class="in two">
+<div><h2 data-t="profile">プロフィール</h2>
+<p class="lead" data-t="p1">株式会社ゲームデザインラボ所属。2013年に秋葉原のレトロゲーム店でアルバイト、2015年に株式会社カプコン東京支社へゲームデザイナーとして新卒入社。以後、各社でアクションゲームのレベルデザインを中心に幅広い分野を経験。</p>
+<p class="lead" data-t="p2">2020年にPERACON殿堂入り。2024年よりCEDEC運営委員(ゲームデザイン分野)。</p>
+<p class="facts" data-t="facts">1991年11月8日生まれ/一橋大学 社会学部 卒</p></div>
+<dl class="traits">
+<div><dt data-t="d1">本業</dt><dd data-t="d1b">ゲームデザイナーとして、ゲーム開発業に従事(2015年4月〜)</dd></div>
+<div><dt data-t="d2">副業</dt><dd data-t="d2b">フリーランスとして、ゲーム開発に関する研究や教育、執筆、講演活動</dd></div>
+<div><dt data-t="d3">特性</dt><dd><ul class="dot"><li data-t="s1">幅広い担当パートや開発ツールの経験、技術</li><li data-t="s2">アカデミックなゲーム研究の知見、人脈</li><li data-t="s3">レトロゲームから最新インディーゲーム、海外事情まで、幅広い事例や業界の知識</li><li data-t="s4">教育やナレッジ共有へのコミットメント</li><li data-t="s5">人前でのコミュニケーションや司会進行が得意</li></ul></dd></div>
+</dl></div></section>
+
+<section class="band steel" id="career"><div class="in"><h2 style="margin-bottom:36px" data-t="career">略歴と担当タイトル</h2>
+<div class="job"><div><div class="y" data-t="y0">2025年〜</div><h3 data-t="c0">株式会社ゲームデザインラボ</h3></div><div class="games"><div data-t="c0b">入社、現在に至る。</div></div></div>
+<div class="job"><div><div class="y" data-t="y1">2023年</div><h3 data-t="c1">株式会社名越スタジオ</h3></div><div class="games">
+<div><h3><a href="https://store.steampowered.com/app/4146000/GANG_OF_DRAGON/?l=japanese">GANG OF DRAGON</a></h3><ul class="dot"><li data-t="g1">ゲームデザインのプロトタイピング(システム・レベル・ナラティブ)</li><li data-t="pm">プロジェクトマネジメント</li></ul></div></div></div>
+<div class="job"><div><div class="y" data-t="y2">2016年</div><h3 data-t="c2">株式会社トイロジック</h3></div><div class="games">
+<div><h3><a href="https://www.jp.square-enix.com/foamstars/jp/">FOAMSTARS</a></h3><ul class="dot"><li data-t="g2">ゲームデザインのプロトタイピング(システム・コンバット・レベル)</li><li data-t="pm">プロジェクトマネジメント</li></ul></div>
+<div><h3><a href="https://www.konami.com/games/contra/rc/gate" data-t="g3">魂斗羅ローグコープス</a></h3><ul class="dot"><li data-t="g3a">リードレベルデザイナー:ステージ配置の全体設計、チュートリアル仕様と配置、スクリプト演出、ギミック仕様</li><li data-t="g3b">DLCリードプランナー</li><li data-t="pm">プロジェクトマネジメント</li></ul></div>
+<div><h3 data-t="g4"><a href="https://www.dq11.jp/">ドラゴンクエストⅪ 過ぎ去りし時を求めて</a>(3DS版)</h3><ul class="dot"><li data-t="g4a">エネミーのAIやパラメータのバランス調整</li><li data-t="g4b">ボス戦のゲームデザイン</li></ul></div>
+<div><h3 data-t="g5">新人研修設計・技術研究チーム</h3><ul class="dot"><li><a href="https://t.co/6cXQASJUsk" data-t="g5a">プランナー研修から見る“ゲームデザイン”の教え方(ゲームメーカーズ)</a></li></ul></div></div></div>
+<div class="job"><div><div class="y" data-t="y3">2015年</div><h3 data-t="c3">株式会社カプコン</h3></div><div class="games">
+<div><h3><a href="https://www.mhf-z.jp/" data-t="g6">モンスターハンターフロンティア</a></h3><ul class="dot"><li data-t="g6a">運営施策の企画</li><li data-t="g6b">イベントクエストの難易度調整</li></ul></div></div></div>
+</div></section>
+<div class="zip"></div>
+
+<section class="band red" id="skills"><div class="in"><h2 data-t="skills">特に得意な専門分野</h2>
+<div class="main4">
+<div><h3 data-t="k1">レベルデザイン</h3><ul class="dot"><li data-t="k1a">ステージ設計や配置の実作業、ドキュメント作成、アセット発注</li><li data-t="k1b">それらのディレクション、マネジメント</li><li><a href="https://1drv.ms/x/s!As7rbFx9Lbr9m3tFuAvxsvYSoS1Q?e=qTW7eZ" data-t="k1c">配置フィードバック資料のサンプル</a></li></ul></div>
+<div><h3 data-t="k2">ゲームデザインの初期設計や改善</h3><ul class="dot"><li data-t="k2a">コンセプトワーク、コアメカニクス設計</li><li data-t="k2b">プロトタイプ検証、イテレーション運営</li><li data-t="k2c">ユーザーテストとフィードバック分析、課題設定</li><li data-t="k2d">全般の問題解決提案、コンサルティング</li></ul></div>
+<div><h3 data-t="k3">幅広い事例知識</h3><ul class="dot"><li data-t="k3a">レトロゲームから最新インディーゲームまで</li><li data-t="k3b">レトロゲーム店に勤務経験あり</li></ul></div>
+<div><h3 data-t="k4">コンセプトシート作成</h3><ul class="dot"><li><a href="https://peracon.cesa.or.jp/archive/HallOfFame.html" data-t="k4a">2020年 PERACON殿堂入り</a></li><li><a href="#creation" data-t="k4b">入賞作の企画シートを見る</a></li></ul></div>
+</div></div></section>
+
+<section class="band"><div class="in three">
+<div><h3 data-t="o1">実用レベルで対応できる分野</h3><ul class="dot"><li data-t="o1a">仕様書作成、データ調整、マネジメント<small>アクション/コンバットデザイン、プレイループ/経済設計、クエスト/イベントシーン作成(スクリプティング)、UI/情報設計</small></li><li data-t="o1b">ゲーム開発のプロジェクトマネジメント</li><li data-t="o1c">仕様書やワークフローの環境整備</li><li data-t="o1d">エンジニアリングやCGアーツに関する基礎知識</li></ul></div>
+<div><h3 data-t="o2">扱えるツール</h3><ul class="dot"><li>Unreal Engine 4 / 5<small data-t="o2a">レベルデザインやBlueprintの実作業経験あり</small></li><li>JIRA / Redmine<small data-t="o2b">PMとして運用経験あり</small></li><li>Confluence / SharePoint / Notion</li><li data-t="o2c">Perforce P4(P4V)/ TortoiseSVN</li><li>Slack / Teams</li><li>Excel</li><li>PowerPoint / Photoshop<small data-t="o2d">PERACONで培った技術を仕様書作成や画像編集に活用</small></li><li>Premiere</li></ul></div>
+<div><h3 data-t="o3">資格</h3><ul class="cert"><li><img src="img/cgarts.webp" alt="" loading="lazy"><div data-t="o3a"><a href="https://www.cgarts.or.jp/v1/kentei/meister/index.html">CG-ARTS クリエイティブマイスター・デジタルメディアマイスター</a>(文部科学省認定)<small>CGクリエイター検定エキスパート<br>マルチメディア検定エキスパート<br>Webデザイナー検定エキスパート</small></div></li><li><img src="img/aft.webp" alt="" loading="lazy"><div data-t="o3b">2級色彩コーディネーター(文部科学省後援)</div></li><li><img src="img/ux.webp" alt="" loading="lazy"><div data-t="o3c">UX検定基礎</div></li></ul></div>
+</div></section>
+
+<section class="band steel" id="research"><div class="in two">
+<div><h2 data-t="research">ゲーム開発の研究と教育</h2><p class="lead" data-t="r1">日本のゲーム開発業界全体の底上げにつながることを目指し、<a href="https://twitter.com/my_syumi_game">SNS</a>や<a href="https://my-syumi-game.hatenablog.com/">ブログ</a>での発信、動画出演、学校講演、執筆、イベント出演を行っています。大学などの研究者や教育者とも交流が深いです。</p>
+<ul class="theme" style="margin-top:20px"><li data-t="r2">ゲーム開発とアカデミアの橋渡し</li><li data-t="r3">ゲームデザインスキルの体系化・標準化・共通言語化・海外知見輸入</li><li data-t="r4">ゲームデザイナーの教育・新人研修</li></ul></div>
+<div><h3 style="font-size:24px" data-t="w0">こんな仕事ができます</h3><ul class="offer"><li data-t="w1">講評・アドバイス・コンサルティング・テストプレイ</li><li data-t="w2">学校やセミナーでの講義・講演</li><li data-t="w3">動画やイベントへの出演・登壇・モデレーター</li><li data-t="w4">勉強会の開催・運営</li><li data-t="w5">書籍や記事の執筆</li><li data-t="w6">新人研修や教育カリキュラムの設計・指導</li><li data-t="w7">ゲームデザイナーのキャリア相談・就活支援</li></ul>
+<h3 style="margin-top:36px" data-t="v0">継続的な活動</h3><ul class="dot" style="margin-top:8px">
+<li data-t="v1">ブログ「<a href="https://my-syumi-game.hatenablog.com/">myゲーム趣味レーター</a>」:<a href="https://my-syumi-game.hatenablog.com/entry/2021/08/12/011604">プランナーの参考になるWebリスト</a>(最も読まれている記事)、<a href="https://my-syumi-game.hatenablog.com/entry/2023/10/21/050750">海外レベルデザイン文献の翻訳</a>、<a href="https://my-syumi-game.hatenablog.com/entry/2022/11/14/132029">ゲームデザインスキルセットの整理</a>など</li>
+<li data-t="v2"><a href="http://socio-logic.jp/GameStudies/">ゲーム研究読書会</a>に常連参加。開発者と研究者が集まり、ゲーム研究関連書籍を読み進めています</li>
+<li data-t="v3"><a href="https://digrajapan.org/">デジタルゲーム学会 DiGRA</a>(2014年入会、No.486)</li><li data-t="v4"><a href="https://www.gamepres.org/">ゲーム保存協会</a>(2018年入会)</li></ul></div>
+</div></section>
+
+<section class="band" id="works"><div class="in"><h2 data-t="works">登壇・執筆・教育の実績</h2>
+<div class="chips" id="chips" role="group" aria-label="種類で絞り込む"></div><div id="list"></div></div></section>
+<div class="zip"></div>
+
+<section class="band red" id="creation"><div class="in"><h2 data-t="pera">PERACON殿堂入り</h2>
+<p class="lead" style="max-width:44em" data-t="pera1">PERACON(ペラ企画コンテスト)は、CEDEC内で開催される、企画コンセプトをA4用紙1枚にまとめて競うコンテストです。ベスト10位に3回入賞すると<a href="https://peracon.cesa.or.jp/archive/HallOfFame.html">殿堂入り</a>となり、歴代で16人しかいません。シートは押すと拡大します。</p>
+<div class="sheet"><button data-i="peracon2020"><img src="img/peracon2020.webp" width="1040" height="720" alt="企画シート「SUBMARINE PANIC」"><span data-t="z1"><b>SUBMARINE PANIC</b>2020年 第5位(581人中)</span></button>
+<button data-i="peracon2015"><img src="img/peracon2015.webp" width="760" height="525" alt="企画シート「ZIP RIDER」"><span data-t="z2"><b>ZIP RIDER</b>2015年 第5位(242人中)</span></button>
+<button data-i="peracon2019"><img src="img/peracon2019.webp" width="1122" height="795" alt="企画シート「完全無敵ミスリードマン」"><span data-t="z3"><b>完全★無敵 ミスリードマン</b>2019年 第6位(250人中)</span></button></div></div></section>
+
+<section class="band"><div class="in"><h2 style="margin-bottom:32px" data-t="m0">その他の創作</h2><div class="made">
+<div><img src="img/turret.webp" width="900" height="514" loading="lazy" alt="Turret Partyのゲーム画面。砲台が並ぶアリーナを見下ろした構図"><h3 data-t="m1">同人ゲーム『Turret Party』(2020年)</h3><p data-t="m1a">企画原案・ディレクター・UIデザインを担当。講談社クリエイターズラボの一次選考を通過し、Unityで1か月かけてプロトタイプを制作しました(発売には至らず)。</p>
+<ul class="dot"><li><a href="https://1drv.ms/b/s!As7rbFx9Lbr9m3jg-vzWWkHKPArn?e=Q0h7Jf" data-t="m1b">企画資料</a></li><li><a href="https://x.com/All_Ludoken/status/1324019621033201664" data-t="m1c">プロトタイプ版とPV</a></li></ul></div>
+<div><h3 data-t="m2">「お笑い」の制作とライブ出演</h3><p data-t="m2a">学生時代から漫才やコントを制作し、時々ライブに出演しています。学生時代の大会で全国3位の経験があります。</p>
+<ul class="dot"><li><a href="https://www.youtube.com/watch?v=4RDF908ZRXw&t=11s" data-t="m2b">動画1(YouTube)</a></li><li><a href="https://www.youtube.com/watch?v=zndzO6ufHOk&t=38s" data-t="m2c">動画2(YouTube)</a></li></ul>
+<h3 style="margin-top:40px" data-t="m3">学士卒業論文(2015年)</h3><p><a href="https://1drv.ms/b/s!As7rbFx9Lbr9m3o6TUrYteJTsngJ?e=QSheOD" data-t="m3a">『ゲーム文化黎明史研究 -コンピュータゲーム誕生までの歴史-』</a></p></div>
+</div></div></section>
+</main>
+
+<footer id="links"><div class="in"><h2 data-t="n6">リンク</h2><ul>
+<li><a href="https://twitter.com/my_syumi_game">X<small>@my_syumi_game</small></a></li>
+<li><a href="https://bsky.app/profile/my-syumi-game.bsky.social">Bluesky<small>@my-syumi-game.bsky.social</small></a></li>
+<li><a href="https://www.linkedin.com/in/atataka-chiku-611a16193/" data-t="f1">LinkedIn<small>職務経歴</small></a></li>
+<li><a href="https://www.docswell.com/c/c086d945-bd4f-4928-b1e9-65c5107042d2" data-t="f2">ドクセル<small>登壇資料</small></a></li>
+<li><a href="https://my-syumi-game.hatenablog.com/" data-t="f3">ブログ<small>myゲーム趣味レーター</small></a></li>
+</ul><p data-t="foot">テトラポッド葉山(知久 温) 最終更新 2026年12月23日</p></div></footer>
+<dialog id="big" aria-label="企画シートの拡大表示"><button id="shut" data-t="shut">閉じる</button><img id="bigimg" alt=""></dialog>
+<script>{
+const D='https://www.docswell.com/s/',C='https://cedec.cesa.or.jp/';
+// y:年 k:種類 t:題名 e:場・役割 p:説明 i:画像 b:書籍の表紙 l:[リンク名,URL]
+const W=[
+{y:2026,k:'監修',t:'『ゲームデザイン超入門』監修',e:'濱村崇 著/知久温 監修(インプレス)',p:'ブレない“企画書”と“おもしろい”の創りかた。2027年2月24日発売予定。',i:'nyumon',b:1,l:[['書籍ページ','https://book.impress.co.jp/books/1123101040']]},
+{y:2026,k:'登壇',t:'デジタルゲーム開発者から見たボードゲームとは?',e:'CEDEC×ゲームマーケット/ゲームマーケット2026秋 スペシャルステージ',i:'gamemarket',l:[['アーカイブ動画','https://www.youtube.com/watch?v=MArTYOlcXRo'],['公式アーカイブ','http://gamemarket.jp/information/177491'],['公式サイト','https://gamemarket.jp/booth/5140']]},
+{y:2026,k:'執筆',t:'QTEが目指した「ゲームの夢」と現在地',e:'note 遊星歯車機関',p:'書籍版『遊星 物語るゲームたち』(2026年11月8日 文学フリマ東京43頒布)に収録。',i:'yusei',b:1,l:[['記事を読む','https://note.com/planetary_gear/n/n996e1bbad619'],['書籍版の告知','https://note.com/planetary_gear/n/n741e545c3d76']]},
+{y:2026,k:'登壇',t:'ゲームデザインの基礎教養:ループ×フロー理論でおもしろさを点検しよう',e:'ゲームメーカーズ スクランブル2026',i:'scramble',l:[['スライド',D+'gamemakers/K7NPEG-GameMakersScramble2026_ArchivesA1'],['イベントページ','https://gamemakers.jp/scramble2026/']]},
+{y:2026,k:'登壇',t:'殿堂入りに訊く!PERACON2026総決算',e:'CEDEC2026',p:'歴代PERACON殿堂入りメンバーとして登壇。テーマ「レトロ」の自作シートとともに、応募作品を講評・議論しました。',i:'peracon2026',l:[['セッションページ',C+'2026/timetable/detail/s69fdcae0c74a8/'],['CEDiL資料','https://cedil.cesa.or.jp/cedil_sessions/view/3369']]},
+{y:2026,k:'運営・審査',t:'CEDEC2026 ゲームデザイン部門 主担当',l:[['委員一覧',C+'2026/committee/index.php'],['ジャンル別聴講メモ','https://my-syumi-game.hatenablog.com/entry/2026/07/30/001631']]},
+{y:2026,k:'登壇',t:'GDC報告会2026 ゲームデザイン報告',e:'IGDA Japan',i:'gdc2026',l:[['スライド','https://docswell.com/s/my_syumi_game/Z8N2V7-GDC2026_GameDesign']]},
+{y:2026,k:'執筆',t:'大阪万博2025における「ゲーム的展示」の研究',e:'同人誌『体験型エンタメガイド VOL.1』',i:'entame',b:1,l:[['同人誌の紹介','https://note.com/elejun/n/nd2b65e23129c']]},
+{y:2026,k:'教育',t:'ゲームデザイナー新人研修 特別講義',e:'株式会社ロジカルビート',i:'logical',l:[['研修レポート','https://logicalbeat.co.jp/blog/25139/']]},
+{y:2025,k:'教育',t:'ゲームデザイナー概論',e:'ヒューマンアカデミー 講義',i:'gairon',l:[['公開資料',D+'my_syumi_game/5DWRQD-2025-12-30-IntroGameDesigner']]},
+{y:2025,k:'運営・審査',t:'ゲームクリエイター甲子園2025 総合大賞2次審査員',l:[['審査員一覧','https://game.creators-guild.com/gck2025-judge/']]},
+{y:2025,k:'登壇',t:'GDC2025頻出の海外ゲームデザイン用語を紹介!',e:'CEDEC Lightning 2025',i:'lightning',l:[['スライド',D+'my_syumi_game/ZGQ3Y9-2025-07-29-CEDECLT2025']]},
+{y:2025,k:'運営・審査',t:'CEDEC2025 ゲームデザイン部門 企画委員/PERACON実行委員',l:[['委員一覧',C+'2025/committee/'],['招待セッション紹介','https://my-syumi-game.hatenablog.com/entry/2025/07/11/190319']]},
+{y:2025,k:'教育',t:'「ゲームデザイン論2025」講義協力',e:'東京大学(濱村崇先生のアシスタント)',i:'utokyo',b:1,l:[['講義サイト','https://sites.google.com/view/gamedesign2025/home']]},
+{y:2025,k:'登壇',t:'“外交官”としてのレベルデザイナー',e:'CGWORLD主催セミナー「Level Designer’s Matrix」',p:'ゲーム開発現場における役割と実践テクニック。',i:'matrix',l:[['スライド',D+'my_syumi_game/5M68W9-Level-Designer-Diplomats'],['セッションページ','https://cgworld.jp/special/leveldesigners/session/session-03.html'],['セミナー公式','https://cgworld.jp/special/leveldesigners/index.html'],['関連インタビュー(CGWORLD)','https://cgworld.jp/article/2508-leveldesign.html']]},
+{y:2025,k:'翻訳協力',t:'『レベルデザインの教科書』翻訳協力',e:'ボーンデジタル',p:'ゲーム制作のための建築的アプローチ。Architectural Approach to Level Design 2nd Edition 日本語版。',i:'ldbook',b:1,l:[['書籍ページ','https://t.co/yW37DY7iF9']]},
+{y:2025,k:'登壇',t:'GDC2025報告会 ゲームデザイン報告',e:'国際ゲーム開発者協会日本(IGDA Japan)',i:'gdc2025',l:[['スライド',D+'my_syumi_game/KV1N7J-GDC2025_GameDesign/1'],['報告会の案内','https://www.igda.jp/2025/03/14/15388/'],['講演スライド一覧','https://www.igda.jp/2025/04/13/15435/']]},
+{y:2024,k:'登壇',t:'明日から使える!海外文献に頻出するLevel Design用語の紹介',e:'CEDEC2024(ゲームデザイン部門 企画委員も担当)',p:'海外のレベルデザインの手法や用語をわかりやすく紹介し、国内のレベルデザイン業務の向上や、レベルデザイナーどうしの意見交換を呼びかけました。',i:'cedec2024',l:[['スライド',D+'my_syumi_game/ZR22VE-CEDEC2024_LevelDesignKeywords'],['講演動画','https://youtu.be/p6bq85LndYc'],['セッションページ',C+'2024/session/detail/s6609be8ca5282/'],['記事(4Gamer)','https://www.4gamer.net/games/999/G999905/20240825025/'],['記事(ゲームメーカーズ)','https://gamemakers.jp/article/2024_10_18_82212/'],['記事(IGDSHARE、中国語)','https://igdshare.org/content/cedec2024_level_design']]},
+{y:2024,k:'登壇',t:'プランナーパネルトーク モデレーター',e:'ゲームキャリアEXPO',p:'就活生向けに各社のゲームデザイナーを招いたトークセッションで司会進行を担当。就活相談コーナーも受け持ちました。',l:[['イベントページ','https://eventory.cc/event/game-career-expo-240211/speaker/54769']]},
+{y:2024,k:'教育',t:'ゲームデザインにおけるゲームAIの役割',e:'東京国際工科専門職大学 特別講義',p:'連続講義「ゲームAI」の1コマ。基本的なフレームワークと、ゲームAIという仕様が生み出す価値を講義しました。',i:'gameai',l:[['スライド',D+'my_syumi_game/54Q778-GameDesignAI']]},
+{y:2023,k:'運営・審査',t:'CEDEC2024 ゲームデザイン部門 企画委員 参画/PERACON審査員',p:'以下のセッションを招待しました。',l:[['『ゼルダの伝説 ティアーズ オブ ザ キングダム』のスクラビルドができるまで',C+'2024/session/detail/s661cd11e48b37/'],['ゲームUXコミュニティに見る「人類共通の脳機能」とゲームデザインへの応用',C+'2024/session/detail/s661cd0eba206c/'],['委員一覧',C+'2024/committee/']]},
+{y:2023,k:'運営・審査',t:'ゲームクリエイターズ甲子園 特別講評',p:'レベルデザインを学べる意外な方法!遊ぶ人を楽しませる不思議な設計。',i:'gck',l:[['動画を見る','https://youtu.be/Xh7xjF0MFSQ']]},
+{y:2022,k:'登壇',t:'体系的で実践的なゲームプランナー新人研修を目指して',e:'CEDEC2022',p:'曖昧とされているゲームプランナーの職能を体系化し、新人へ効果的に指導する手法を、検討過程や具体事例とともに紹介しています。',i:'cedec2022',l:[['スライド',D+'toylogic/ZDXJ85-2022-08-25-145637'],['セッションページ',C+'2022/session/detail/174'],['記事(ゲームメーカーズ)','https://t.co/6cXQASJUsk']]},
+{y:2022,k:'運営・審査',t:'PERACON2022 審査員'}];
+// 英語の実績。Wと同じ並び:[題名, 場・役割, 説明, [リンク名]]
+const WE=[
+["Introduction to Game Design (supervising editor)", "By Takashi Hamamura, supervised by Atataka Chiku (Impress)", "How to create focused pitches and real fun. In Japanese; due out 24 February 2027.", ["Book page"]],
+["Board games as seen by video game developers", "CEDEC × Game Market, Game Market 2026 Autumn special stage", "", ["Video", "Official archive", "Official site"]],
+["QTEs: the “dream of games” they aimed for, and where they are now", "Yusei Haguruma Kikan, on note", "Also included in the group’s print anthology Yusei, released 8 November 2026 at Bungaku Flea Market Tokyo 43.", ["Read the article", "About the print edition"]],
+["Game design fundamentals: check your fun with loop × flow theory", "Game Makers Scramble 2026", "", ["Slides", "Event page"]],
+["Ask the Hall of Famers! PERACON 2026 in review", "CEDEC 2026", "Appeared as one of the PERACON Hall of Fame members, reviewing and discussing the entries alongside my own sheet on the 2026 theme, “retro”.", ["Session page", "CEDiL materials"]],
+["CEDEC 2026 game design track, lead", "", "", ["Committee", "My session notes"]],
+["GDC 2026 report: game design", "IGDA Japan", "", ["Slides"]],
+["A study of game-like exhibits at Expo 2025 Osaka", "Self-published magazine, Taikengata Entame Guide (Interactive Entertainment Guide) Vol. 1", "", ["About the magazine"]],
+["Guest lecture for new game designers", "Logicalbeat", "", ["Training report"]],
+["Introduction to the game designer’s job", "Lecture at Human Academy", "", ["Slides"]],
+["Game Creators Koshien 2025, second-round judge for the grand prize", "", "", ["Judges"]],
+["Overseas game design terms heard most at GDC 2025", "CEDEC Lightning 2025", "", ["Slides"]],
+["CEDEC 2025 game design track, planning committee / PERACON organising committee", "", "", ["Committee", "Invited sessions"]],
+["Game Design Theory 2025, teaching support", "The University of Tokyo (assistant to Takashi Hamamura)", "", ["Course site"]],
+["The level designer as “diplomat”", "Level Designer’s Matrix, a CGWORLD seminar", "The role in a development team, and practical techniques.", ["Slides", "Session page", "Seminar site", "Related interview (CGWORLD)"]],
+["An Architectural Approach to Level Design, 2nd Edition (translation support)", "Japanese edition, Born Digital", "Helped with the Japanese translation of the book.", ["Book page"]],
+["GDC 2025 report: game design", "IGDA Japan", "", ["Slides", "About the event", "All slides"]],
+["Level design terms you’ll meet in overseas writing, ready to use tomorrow", "CEDEC 2024 (also on the game design planning committee)", "An accessible introduction to level design methods and terms used outside Japan, calling for better level design practice in Japan and more exchange between level designers.", ["Slides", "Video", "Session page", "Article (4Gamer)", "Article (Game Makers)", "Article (IGDSHARE, in Chinese)"]],
+["Game planner panel talk, moderator", "Game Career EXPO", "Moderated a talk session for job-hunting students with game designers from several companies, and also ran a career advice booth.", ["Event page"]],
+["The role of game AI in game design", "Guest lecture, International Professional University of Technology in Tokyo", "One class in a lecture series on game AI, covering a basic game design framework and the value that game AI adds to it.", ["Slides"]],
+["CEDEC 2024 game design track, planning committee / PERACON judge", "", "I invited the sessions below.", ["The road to scrabuilding in The Legend of Zelda: Tears of the Kingdom", "Shared human brain functions, seen through the game UX community, and their use in game design", "Committee"]],
+["Game Creators Koshien, special review", "", "A surprising way to learn level design: curious designs that delight players.", ["Watch the video"]],
+["Towards systematic, practical training for new game planners", "CEDEC 2022", "How we defined the loosely understood skills of a game planner and taught them effectively to new hires, with the thinking behind it and concrete examples.", ["Slides", "Session page", "Article (Game Makers)"]],
+["PERACON 2022 judge", "", "", []]];
+// 英語の本文。キーはHTMLのdata-t
+const EN={
+"n1":"Career",
+"n2":"Expertise",
+"n3":"Research",
+"n4":"Talks & writing",
+"n5":"Creative work",
+"n6":"Links",
+"profile":"Profile",
+"h1":"Atataka<br>Chiku",
+"yomi":"",
+"name":"Tetrapod Hayama",
+"role":"Video game designer<br>Game design evangelist",
+"intro":"I specialise in level design and work across the whole process, from concept and prototyping to final tuning. I also research, teach and share knowledge about game design.",
+"go1":"See talks & writing",
+"go2":"See career",
+"credit":"Illustrated by <a href=\"https://x.com/nitokiyoshi\">Kiyoshi Nito</a>",
+"p1":"I work at Game Design Lab. After a part-time job at a retro game shop in Akihabara in 2013, I joined Capcom’s Tokyo office as a new-graduate game designer in 2015. Since then I have worked at several studios in a wide range of areas, mainly level design for action games.",
+"p2":"Inducted into the PERACON Hall of Fame in 2020. CEDEC committee member (game design track) since 2024.",
+"facts":"Born 8 November 1991. Graduated from the Faculty of Social Sciences, Hitotsubashi University",
+"d1":"Main work",
+"d1b":"Game designer in game development (since April 2015)",
+"d2":"Freelance",
+"d2b":"Research, teaching, writing and speaking on game development",
+"d3":"Strengths",
+"s1":"Experience and skill across many roles and development tools",
+"s2":"Knowledge of academic game studies, and connections in the field",
+"s3":"Broad knowledge of games and the industry, from retro titles to the latest indies and trends outside Japan",
+"s4":"Commitment to education and knowledge sharing",
+"s5":"Comfortable speaking in public and moderating",
+"career":"Career and titles",
+"c0":"Game Design Lab",
+"c0b":"Joined in 2025; current position.",
+"c1":"Nagoshi Studio",
+"c2":"Toylogic",
+"c3":"Capcom",
+"y0":"2025–",
+"y1":"2023",
+"y2":"2016",
+"y3":"2015",
+"g1":"Game design prototyping (systems, levels, narrative)",
+"pm":"Project management",
+"g2":"Game design prototyping (systems, combat, levels)",
+"g3":"Contra: Rogue Corps",
+"g3a":"Lead level designer: overall stage layout, tutorial specs and placement, scripted sequences, gimmick specs",
+"g3b":"Lead planner for DLC",
+"g4":"<a href=\"https://www.dq11.jp/\">Dragon Quest XI</a> (Nintendo 3DS version)",
+"g4a":"Balancing enemy AI and parameters",
+"g4b":"Boss battle design",
+"g5":"New-hire training design and technical research team",
+"g5a":"How to teach “game design”, seen through planner training (Game Makers, in Japanese)",
+"g6":"Monster Hunter Frontier",
+"g6a":"Planning live-service campaigns",
+"g6b":"Difficulty tuning for event quests",
+"skills":"Core expertise",
+"k1":"Level design",
+"k1a":"Hands-on stage design and layout, documentation, asset requests",
+"k1b":"Direction and management of that work",
+"k1c":"Sample layout feedback document (in Japanese)",
+"k2":"Early-stage game design and improvement",
+"k2a":"Concept work and core mechanics design",
+"k2b":"Prototype testing and running iterations",
+"k2c":"User testing, feedback analysis and problem framing",
+"k2d":"Problem solving and consulting across game design",
+"k3":"Wide knowledge of games",
+"k3a":"From retro games to the latest indies",
+"k3b":"Former retro game shop staff",
+"k4":"Concept sheets",
+"k4a":"PERACON Hall of Fame, 2020",
+"k4b":"See the prize-winning sheets",
+"o1":"Other working skills",
+"o1a":"Specs, data tuning and management<small>Action and combat design, play loops and economy, quests and event scenes (scripting), UI and information design</small>",
+"o1b":"Project management for game development",
+"o1c":"Setting up documentation and workflows",
+"o1d":"Basic knowledge of engineering and CG art",
+"o2":"Tools",
+"o2a":"Hands-on level design and Blueprint work",
+"o2b":"Used as a project manager",
+"o2c":"Perforce P4 (P4V) / TortoiseSVN",
+"o2d":"Skills honed through PERACON, used for specs and image editing",
+"o3":"Certifications",
+"o3a":"<a href=\"https://www.cgarts.or.jp/v1/kentei/meister/index.html\">CG-ARTS Creative Meister and Digital Media Meister</a> (accredited by Japan’s Ministry of Education, MEXT)<small>CG Creator, Expert<br>Multimedia, Expert<br>Web Designer, Expert</small>",
+"o3b":"Color Coordinator, Grade 2 (supported by MEXT)",
+"o3c":"UX Certification, Foundation level",
+"research":"Game development research and education",
+"r1":"To help raise the level of game development across Japan, I post on <a href=\"https://twitter.com/my_syumi_game\">social media</a> and my <a href=\"https://my-syumi-game.hatenablog.com/\">blog</a>, appear in videos and at events, lecture at schools and write. I also have close ties with university researchers and educators.",
+"r2":"Bridging game development and academia",
+"r3":"Systematising and standardising game design skills, building a shared vocabulary, and bringing in knowledge from overseas",
+"r4":"Educating game designers and training new hires",
+"w0":"What I can do for you",
+"w1":"Reviews, advice, consulting and playtesting",
+"w2":"Lectures and talks at schools and seminars",
+"w3":"Video and event appearances, speaking and moderating",
+"w4":"Organising and running study groups",
+"w5":"Writing books and articles",
+"w6":"Designing and teaching training programmes and curricula",
+"w7":"Career advice and job-hunting support for game designers",
+"v0":"Ongoing activities",
+"v1":"<a href=\"https://my-syumi-game.hatenablog.com/\">My blog</a> (in Japanese), including <a href=\"https://my-syumi-game.hatenablog.com/entry/2021/08/12/011604\">useful websites for game planners</a> (the most-read post), <a href=\"https://my-syumi-game.hatenablog.com/entry/2023/10/21/050750\">translations of overseas level design writing</a> and <a href=\"https://my-syumi-game.hatenablog.com/entry/2022/11/14/132029\">an overview of game design skill sets</a>",
+"v2":"Regular member of a <a href=\"http://socio-logic.jp/GameStudies/\">game studies reading group</a> where developers and researchers read books on game studies together",
+"v3":"<a href=\"https://digrajapan.org/\">DiGRA Japan</a> (member since 2014, No. 486)",
+"v4":"<a href=\"https://www.gamepres.org/\">Game Preservation Society</a> (member since 2018)",
+"works":"Talks, writing and teaching",
+"pera":"PERACON Hall of Fame",
+"pera1":"PERACON is a contest held at CEDEC, Japan’s game developer conference, in which entrants pitch a game concept on a single A4 sheet. Placing in the top 10 three times earns a place in the <a href=\"https://peracon.cesa.or.jp/archive/HallOfFame.html\">Hall of Fame</a>, which only 16 people have ever achieved. Select a sheet to enlarge it (sheets are in Japanese).",
+"z1":"<b>SUBMARINE PANIC</b>5th of 581 entrants, 2020",
+"z2":"<b>ZIP RIDER</b>5th of 242 entrants, 2015",
+"z3":"<b>Invincible Mislead Man</b>6th of 250 entrants, 2019",
+"m0":"Other creative work",
+"m1":"Turret Party, indie game (2020)",
+"m1a":"Original concept, direction and UI design. It passed the first selection round of Kodansha’s Game Creators’ Lab, and we built a prototype in Unity in one month. It was not released.",
+"m1b":"Concept document (in Japanese)",
+"m1c":"Prototype and trailer",
+"m2":"Writing and performing comedy",
+"m2a":"I have written manzai (stand-up duo) and sketch comedy since my student days and still perform live now and then. I once placed third nationwide in a student competition.",
+"m2b":"Video 1 (YouTube, in Japanese)",
+"m2c":"Video 2 (YouTube, in Japanese)",
+"m3":"Bachelor’s thesis (2015)",
+"m3a":"The Dawn of Game Culture: A History up to the Birth of Computer Games (in Japanese)",
+"f1":"LinkedIn<small>Work history</small>",
+"f2":"Docswell<small>Slides from my talks</small>",
+"f3":"Blog<small>In Japanese</small>",
+"foot":"Tetrapod Hayama (Atataka Chiku). Last updated 23 December 2026",
+"shut":"Close"};
+const KE={'すべて':'All','登壇':'Talks','執筆':'Writing','監修':'Supervision','翻訳協力':'Translation support','教育':'Teaching','運営・審査':'Committees & judging'};
+const $=i=>document.getElementById(i),K=['すべて','登壇','執筆','監修','翻訳協力','教育','運営・審査'];
+let cur=K[0],en=false;
+const JA={},els=[...document.querySelectorAll('[data-t]')];els.forEach(x=>JA[x.dataset.t]=x.innerHTML);
+W.forEach((w,i)=>w.n=i);
+const pick=w=>{if(!en)return w;const[t,e,p,l]=WE[w.n];return{...w,t,e,p,l:w.l&&w.l.map((x,i)=>[l[i],x[1]])}};
+const show=()=>{
+ $('chips').innerHTML=K.map(k=>`<button id="f${K.indexOf(k)}" aria-pressed="${k===cur}">${en?KE[k]:k} ${k===K[0]?W.length:W.filter(w=>w.k===k).length}</button>`).join('');
+ const v=W.filter(w=>cur===K[0]||w.k===cur).map(pick);
+ $('chips').setAttribute('aria-label',en?'Filter by type':'種類で絞り込む');
+ $('list').innerHTML=[...new Set(v.map(w=>w.y))].map(y=>`<div class="yr"><b>${y}${en?'':'年'}</b><div class="cards">${v.filter(w=>w.y===y).map(w=>`<article class="c steel${w.b?' book':''}">${w.i?`<img src="img/${w.i}.webp" loading="lazy" alt="">`:''}<div><span class="k">${en?KE[w.k]:w.k}</span><h3>${w.t}</h3>${w.e?`<p>${w.e}</p>`:''}${w.p?`<p>${w.p}</p>`:''}${w.l?`<ul>${w.l.map(l=>`<li><a href="${l[1]}">${l[0]}</a></li>`).join('')}</ul>`:''}</div></article>`).join('')}</div></div>`).join('')};
+const lang=v=>{en=v;document.documentElement.lang=en?'en':'ja';document.title=en?'Tetrapod Hayama portfolio':'テトラポッド葉山 ポートフォリオ';
+ els.forEach(x=>x.innerHTML=(en?EN:JA)[x.dataset.t]);$('en').setAttribute('aria-pressed',en);$('ja').setAttribute('aria-pressed',!en);show();
+ try{localStorage.setItem('lang',en?'en':'ja')}catch{}};
+// #english / #japanese 付きのリンクで、その言語のページが開く
+const byHash=()=>{const h=location.hash;if(h==='#english')lang(true);else if(h==='#japanese')lang(false);else return false;return true};
+let saved;try{saved=localStorage.getItem('lang')}catch{}
+if(!byHash())lang(saved==='en');
+addEventListener('hashchange',byHash);
+$('en').onclick=()=>{lang(true);location.hash='english'};$('ja').onclick=()=>{lang(false);location.hash='japanese'};
+$('chips').addEventListener('click',e=>{const b=e.target.closest('button');if(b){cur=K[+b.id.slice(1)];show();$(b.id).focus()}});
+document.querySelector('.sheet').addEventListener('click',e=>{const b=e.target.closest('button');if(b){const m=b.querySelector('img');$('bigimg').src=m.src;$('bigimg').alt=m.alt;$('big').showModal()}});
+$('shut').onclick=()=>$('big').close();$('big').onclick=e=>{if(e.target===$('big'))$('big').close()};
+}</script></body></html>
